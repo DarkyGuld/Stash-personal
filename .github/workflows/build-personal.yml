@@ -1,3 +1,4 @@
+# personal build
 name: Build personal release APK
 
 # Personal release: latest upstream base + NullBeat relay baked in + YouTube fallback toggle.
